@@ -20,7 +20,7 @@ const books = [
   { id: 4, title: "Deep Work",                     author: "Cal Newport",                status: "to-read", category: "Self-Development" },
   { id: 5, title: "A Mind for Numbers",            author: "Barbara Oakley",             status: "done",    category: "Self-Development" },
   { id: 6, title: "Clean Code",                    author: "Robert C. Martin",           status: "to-read", category: "Engineering"      },
-  { id: 7, title: "Thinking, Fast and Slow",       author: "Daniel Kahneman",            status: "reading", category: "Psychology"       },
+  { id: 7, title: "Thinking, Fast and Slow",       author: "Daniel Kahneman",            status: "reading", category: "Science"          },
   { id: 8, title: "Project Hail Mary",             author: "Andy Weir",                  status: "done",    category: "Fiction"          },
 ];
 
